@@ -1,0 +1,1097 @@
+*{
+    padding: 0; margin: 0; box-sizing: border-box; text-decoration: none; color: black; list-style: none; font-family: sans-serif;
+}
+body{
+    /* border: 2px solid red; */
+    min-height: 100dvh;
+    min-width: 100dvw;
+    overflow-x: hidden;
+}
+header{
+    /* border: 2px solid black; */
+    height: 100px;
+    width: 100%;
+}
+.header1{
+    /* border: 2px solid blue; */
+    height: 45%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 30px;
+    background: rgba(128, 128, 128, 0.116);
+}
+.logo{
+    height: 100%;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    img{
+        height: 90%;
+    }
+}
+.nav{
+    /* border: 2px solid yellow; */
+    height: 100%;
+}
+.nav > ul{
+    /* border: 2px solid red; */
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.nav > ul > li{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    a{
+        display: flex;
+        border-right: 2px solid black;
+        padding: 0px 8px;
+        font-size: .8rem;
+        font-weight: 600;
+    }
+}
+#signin a{
+    border-right: none;
+    padding: 0px 0px 0px 8px;
+}
+.help{
+    position: relative;
+}
+.helpdropdown{
+    position: absolute;
+    border: 2px solid white;
+    display: flex;
+    flex-flow: column;
+    gap: 30px;
+    border-radius: 10px;
+    height: 300px;
+    width: 250px;
+    top: 100%;
+    right: 0;
+    padding: 0px 20px;
+    z-index: 10;
+    background: white;
+    display: none;
+    h3{
+        font-size: 20px;
+    }
+}
+.helpdropdown > ul{
+    /* border: 2px solid blue; */
+    display: grid;
+    height: 90%;
+    margin-top: -15px;
+    flex-flow: column;
+    align-items: start;
+    justify-content: start;
+}
+.helpdropdown > ul > li > a{
+    color: rgb(155, 154, 154);
+    border-right: none;
+}
+.help:hover .helpdropdown{
+    display: flex;
+}
+.helpdropdown > ul > li > a:hover{
+    color: black;
+
+}
+.header2{
+    border: 2px solid white;
+    height: 55%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 30px;
+    position: relative;
+    img{
+        height: 90%;
+        width: 120px;
+    }
+}
+nav{
+    height: 100%;
+}
+nav > ul{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-weight: 600;
+    font-size: 1.2rem;
+    /* border: 2px solid red; */
+    padding: 0px 10px;
+    li{
+        height: 100%;
+        place-content: center;
+        position: static;
+    }
+}
+.Men{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Mendropdown{
+    position: absolute;
+    /* border: 2px solid green; */
+    background-color: white;
+    height: 50vh;
+    left: 0;
+    top: 100%;
+    width: 100%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    /* padding: 0px 120px; */
+}
+.Mendropdown > div{
+    /* border: 2px solid blue; */
+    height: 270px;
+    h3{
+        font-size: 15px;
+    }
+    ul{
+        /* border: 2px solid green; */
+        margin-top: 10px;
+        display: flex;
+        gap: 5px;
+        flex-flow: column;
+        li > a{
+            color: grey;
+            font-size: 14px;
+        }
+    }
+}
+.Mendropdown > div > ul > li >a:hover{
+    color: black;
+}
+.d11{
+    display: flex;
+    flex-flow: column;
+    gap: 40px;
+}
+.dd1 > ul > li > a:hover{
+    color: black;
+}
+.dd2 > ul > li > a:hover{
+    color: black;
+}
+.AA{
+    height: fit-content;
+    width: fit-content;
+    padding: 8px 0px;
+    position: relative;
+}
+.Men:hover .AA::before{
+    content: '';
+    position: absolute;
+    top: 80%;
+    left: 0;
+    border: 2px solid;
+    width: 100%; 
+}
+.Men:hover .Mendropdown{
+    display: flex;
+}
+.Women{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Womendropdown{
+    position: absolute;
+    /* border: 2px solid green; */
+    background-color: white;
+    height: 60vh;
+    width: 100%;
+    top: 100%;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+.Womendropdown > div{
+    /* border: 2px solid blue; */
+    margin-top: -60px;
+    height: 270px;
+    h3{
+        font-size: 15px;
+    }
+    ul{
+        /* border: 2px solid green; */
+        margin-top: 10px;
+        display: flex;
+        gap: 5px;
+        flex-flow: column;
+        li > a{
+            color: grey;
+            font-size: 14px;
+        }
+    }
+}
+.Womendropdown > div > ul > li >a:hover{
+    color: black;
+}
+.d21{
+    display: flex;
+    flex-flow: column;
+    gap: 60px;
+}
+.DD1 > ul > li > a:hover{
+    color: black;
+}
+.DD2 > ul > li > a:hover{
+    color: black;
+}
+.Women:hover .AA::before{
+    content: '';
+    position: absolute;
+    top: 80%;
+    width: 100%;
+    left: 0;
+    border: 2px solid;
+}
+.Women:hover .Womendropdown{
+    display: flex;
+}
+.Kid{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Kidsdropdown{
+    position: absolute;
+    /* border: 2px solid green; */
+    background-color: white;
+    height: 60vh;
+    width: 100%;
+    top: 100%;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+.Kidsdropdown > div{
+    /* border: 2px solid blue; */
+    margin-top: -70px;
+    height: 270px;
+    h3{
+        font-size: 15px;
+    }
+    ul{
+        /* border: 2px solid green; */
+        margin-top: 10px;
+        display: flex;
+        gap: 5px;
+        flex-flow: column;
+        li > a{
+            color: grey;
+            font-size: 14px;
+        }
+    }
+}
+.Kidsdropdown > div > ul > li > a:hover{
+    color: black;
+}
+.d31{
+    display: flex;
+    flex-flow: column;
+    gap: 50px;
+}
+.E1 > ul > li > a:hover{
+    color: black;
+}
+.E2 > ul > li > a:hover{
+    color: black;
+}
+.Kid:hover .Kidsdropdown{
+    display: flex;
+}
+.Kid:hover .AA::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    top: 80%;
+    left: 0;
+    border: 2px solid;
+}
+.Jordan{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Jordandropdown{
+    position: absolute;
+    /* border: 2px solid green; */
+    background-color: white;
+    height: 50vh;
+    width: 100%;
+    top: 100%;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+.Jordandropdown >div{
+    /* border: 2px solid blue; */
+    height: 270px;
+    h3{
+        font-size: 15px;
+    }
+    ul{
+        /* border: 2px solid green; */
+        margin-top: 10px;
+        display: flex;
+        gap: 5px;
+        flex-flow: column;
+        li > a{
+            color: grey;
+            font-size: 14px;
+        }
+    }
+}
+.d41{
+    display: flex;
+    flex-flow: column;
+    gap: 50px;
+}
+.F1 > ul > li > a:hover{
+    color: black;
+}
+.F2 > ul > li > a:hover{
+    color: black;
+}
+.Jordandropdown > div > ul > li >a:hover{
+    color: black;
+}
+.Jordan:hover .Jordandropdown{
+    display: flex;
+}
+.Jordan:hover .AA::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    top: 80%;
+    left: 0;
+    border: 2px solid;
+}
+.NikeSKIMS{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Nikedropdown{
+    position: absolute;
+    /* border: 2px solid green; */
+    background-color: white;
+    height: 50vh;
+    width: 100%;
+    top: 100%;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+.Nikedropdown > div{
+    /* border: 2px solid blue; */
+    height: 270px;
+    h3{
+        font-size: 15px;
+    }
+    ul{
+        /* border: 2px solid green; */
+        margin-top: 10px;
+        display: flex;
+        gap: 5px;
+        flex-flow: column;
+        li > a{
+            color: grey;
+            font-size: 14px;
+        }
+    }
+}
+.Nikedropdown > div > ul > li >a:hover{
+    color: black;
+}
+.NikeSKIMS:hover .Nikedropdown{
+    display: flex;
+}
+.NikeSKIMS:hover .AA::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    top: 80%;
+    left: 0;
+    border: 2px solid ;
+}
+.Sport{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Sportdropdown{
+    position: absolute;
+    /* border: 2px solid green; */
+    background-color: white;
+    height: 70vh;
+    width: 100%;
+    top: 100%;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+.Sportdropdown > div{
+    /* border: 2px solid blue; */
+    margin-top: -140px;
+    height: 270px;
+    h3{
+        font-size: 15px;
+    }
+    ul{
+        /* border: 2px solid green; */
+        margin-top: 10px;
+        display: flex;
+        gap: 5px;
+        flex-flow: column;
+        li > a{
+            color: grey;
+            font-size: 14px;
+        }
+    }
+}
+.d61{
+    display: flex;
+    flex-flow: column;
+    gap: 70px ;
+}
+.K1 > ul > li > a:hover{
+    color: black;
+}
+.K2 > ul > li > a:hover{
+    color: black;
+}
+.d62{
+    display: flex;
+    flex-flow: column;
+    gap: 70px;
+}
+.K3 > ul > li > a:hover{
+    color: black;
+}
+.K4 > ul > li > a:hover{
+    color: black;
+}
+.d63{
+    display: flex;
+    flex-flow: column;
+    gap: 60px;
+}
+.K5 > ul > li > a:hover{
+    color: black;
+}
+.K6 > ul > li > a:hover{
+    color: black;
+}
+.d65{
+    display: flex;
+    flex-flow: column;
+    gap: 50px;
+}
+.K7 > ul > li > a:hover{
+    color: black;
+}
+.K8 > ul > li > a:hover{
+    color: black;
+}
+.Sportdropdown > div > ul > li >a:hover{
+    color: black;
+}
+.Sport:hover .Sportdropdown{
+    display: flex;
+}
+.Sport:hover .AA::before{
+    content: '';
+    position: absolute;
+    top: 80%;
+    width: 100%;
+    left: 0;
+    border: 2px solid;
+}
+.Sale{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Saledropdown{
+    position: absolute;
+    /* border: 2px solid green; */
+    background-color: white;
+    height: 50vh;
+    width: 100%;
+    top: 100%;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+.Saledropdown > div{
+    /* border: 2px solid blue; */
+    height: 270px;
+    h3{
+        font-size: 15px;
+    }
+    ul{
+        /* border: 2px solid green; */
+        margin-top: 10px;
+        display: flex;
+        gap: 5px;
+        flex-flow: column;
+        li > a{
+            color: grey;
+            font-size: 14px;
+        }
+    }
+}
+.Saledropdown > div > ul > li >a:hover{
+    color: black;
+}
+.Sale:hover .Saledropdown{
+    display: flex;
+}
+.Sale:hover .AA::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    top: 80%;
+    left: 0;
+    border: 2px solid;
+}
+.cart{
+    /* border: 2px solid green; */
+    height: 100%;
+    width: 250px;
+    display: flex;
+    flex-flow: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    img{
+        height: 50%;
+        width: 20px;
+    }
+}
+.search{
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    input{
+        height: 70%;
+        width: 100%;
+        border: 2px solid rgba(128, 128, 128, 0.116);
+        border-radius: 50px;
+        outline: none;
+        font-size: 1rem;
+        font-weight: 600;
+        padding-left: 35px;
+        background-color: rgba(128, 128, 128, 0.116);
+    }
+}
+.search > img{
+    position: absolute;
+    height: 45%;
+    left: 10px;
+}
+main{
+    /* border: 2px solid black; */
+    height: 100dvh;
+    width: 100%;
+    display: flex;
+    flex-flow: row;
+    overflow-x: scroll;
+}
+main::-webkit-scrollbar{
+    height: 5px;
+}
+main::-webkit-scrollbar-track{
+    background: #eee;
+}
+main::-webkit-scrollbar-thumb{
+    background: #555;
+    border-radius: 10px;
+}
+main > div{
+    /* border: 2px solid blue; */
+    min-height: 100%;
+    min-width: 100%;
+}
+.Main1{
+    background-image: url(./assets/nikesneakers.webp);
+    background-size: cover;
+}
+.A1{
+    display: flex;
+    flex-flow: column;
+    margin-top: 360px;
+    align-items: center;
+    justify-content: center;
+    h1{
+        font-size: 6rem;
+        color: white;
+    }
+    p{
+        font-size: 1.5rem;
+        color: white;
+    }
+    a{
+        display: flex;
+        border: 2px solid white;
+        border-radius: 20px;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 1.2rem;
+        background-color: white;
+        height: 40px;
+        width: 120px;
+    }
+}
+.Main2{
+    background-image: url(./assets/nikegolf.webp);
+    background-size: cover;
+}
+.A2{
+    display: flex;
+    flex-flow: column;
+    margin-top: 360px;
+    align-items: center;
+    justify-content: center;
+    h1{
+        font-size: 6rem;
+        color: white;
+    }
+    p{
+        font-size: 1.5rem;
+        color: white;
+    }
+    a{
+        display: flex;
+        border: 2px solid white;
+        border-radius: 20px;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 1.2rem;
+        background-color: white;
+        height: 40px;
+        width: 120px;
+    }
+}
+.Main3{
+    background-image: url(./assets/trainright.avif);
+    background-size: cover;
+}
+.A3{
+    display: flex;
+    flex-flow: column;
+    margin-top: 360px;
+    align-items: center;
+    justify-content: center;
+    h1{
+        font-size: 6rem;
+        color: white;
+    }
+    p{
+        font-size: 1.5rem;
+        color: white;
+    }
+    a{
+        display: flex;
+        border: 2px solid white;
+        border-radius: 20px;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 1.2rem;
+        background-color: white;
+        height: 40px;
+        width: 120px;
+    }
+}
+.submain{
+    /* border: 2px solid maroon; */
+    height: 700px;
+    width: 100%;
+    display: flex;
+}
+.Submain1{
+    /* border: 2px solid green; */
+    background-image: url(./assets/nikeredshoe.webp);
+    background-size: cover;
+    height: 100%;
+    width: 50%;
+}
+.SM1{
+    display: flex;
+    flex-flow: column;
+    margin-top: 580px;
+    margin-left: 15px;
+    p{
+        font-size: 1.4rem;
+    }
+    b{
+        font-size: 1.4rem;
+    }
+    a{
+        border: 2px solid white;
+        border-radius: 20px;
+        background-color: white;
+        font-weight: 600;
+        font-size: 1rem;
+        display: flex;
+        height: 40px;
+        width: 120px;
+        align-items: center;
+        justify-content: center;
+    }
+}
+.Submain2{
+    /* border: 2px solid green; */
+    background-image: url(./assets/nikeboot.webp);
+    background-size: cover;
+    height: 100%;
+    width: 50%;
+}
+.SM2{
+    display: flex;
+    flex-flow: column;
+    margin-top: 580px;
+    margin-left: 15px;
+    p{
+        font-size: 1.4rem;
+    }
+    b{
+        font-size: 1.4rem;
+    }
+    a{
+        border: 2px solid white;
+        border-radius: 20px;
+        background-color: white;
+        font-weight: 600;
+        font-size: 1.2rem;
+        display: flex;
+        height: 40px;
+        width: 120px;
+        align-items: center;
+        justify-content: center;
+    }
+}
+section{
+    /* border: 2px solid green; */
+    height: 600px;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    padding: 5px;
+}
+section::-webkit-scrollbar{
+    height: 5px;
+}
+section::-webkit-scrollbar-track{
+    background: #eee;
+}
+section::-webkit-scrollbar-thumb{
+    background: #555;
+    border-radius: 10px;
+}
+section > div{
+    /* border: 2px solid blue; */
+    min-width: 500px;
+    a{
+        border: 2px solid white;
+        border-radius: 20px;
+        background-color: white;
+        font-weight: 600;
+        font-size: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 40px;
+        width: 150px;
+        margin-top: 100%;
+        margin-left: 10px;
+    }
+}
+.sec1{
+    background-image: url(./assets/shopbasketball.webp);
+    background-size: cover;
+}
+.sec2{
+    background-image: url(./assets/Jordangolf.webp);
+    background-size: cover;
+}
+.sec3{
+    background-image: url(./assets/shoptraining.webp);
+    background-size: cover;
+}
+.sec4{
+    background-image: url(./assets/shoprunning.webp);
+    background-size: cover;
+}
+.sec5{
+    background-image: url(./assets/shopsoccer.webp);
+    background-size: cover;
+}
+.subsection1{
+    /* border: 2px solid green; */
+    height: 500px;
+    width: 100%;
+}
+.subsec1{
+    /* border: 2px solid red; */
+    height: 30%;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    h1{
+        font-size: 4.5rem;
+        font-weight: 900;
+    }
+    p{
+        font-size: 1.5rem;
+    }
+}
+.subsec2{
+    /* border: 2px solid red; */
+    height: 70%;
+    display: grid;
+    grid-template-columns: repeat(8 , 1fr);
+    align-items: center;
+    justify-content: center;
+    padding: 0px 250px;
+    gap: 10px;
+}
+.subsec2>div{
+    /* border: 2px solid green; */
+    height: 110px;
+    width: 120px;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    img{
+        height: 80%;
+        width: 100%;
+    }
+    p{
+        height: 15%;
+        text-align: center;
+    }
+}
+.subsection2{
+    /* border: 2px solid blue; */
+    height: 100px;
+    margin-top: 70px;
+}
+.subsect1{
+    /* border: 2px solid green; */
+    height: 40%;
+    width: 100%;
+    img{
+        /* border: 2px solid black; */
+        height: 100%;width: 100%;
+    }
+}
+.subsect2{
+    /* border: 2px solid green; */
+    height: 60%;
+    width: 100%;
+    ul{
+        display: flex;
+        flex-flow: row;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 20px 0px;
+    }
+}
+.parent{
+    /* border: 4px solid red; */
+    margin-top: 50px;
+    height: fit-content; 
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    padding: 20px 0px;
+}
+.child{
+    /* border: 2px solid blue; */
+    height: 200px;
+    width: 65%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: 100%;
+    padding: 10px;
+    gap: 40px;
+    overflow: hidden;
+}
+.child:hover {
+    height: 545px;
+}
+.C1{
+    /* border: 2px solid green; */
+    overflow: hidden;
+    h3{
+        font-weight: 600;
+    }
+}
+.C1 > ul{
+    list-style: none;
+    /* border: 2px solid orange; */
+    overflow: hidden;
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-direction: column;
+    li > a{
+        color: grey;
+        font-size: 16px;
+        font-weight: 600;
+    }
+}
+.C1 > ul > li > a:hover{
+    color: black;
+}
+.subsection3{
+    /* border: 2px solid red; */
+    border-top: 2px solid grey;
+    height: 500px;
+    width: 100%;
+    h4{
+        font-weight: 600;
+        font-size: 1.1rem;
+    }
+}
+.SSect1{
+    /* border: 2px solid maroon; */
+    margin-top: 40px;
+    height: 75%;
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    padding: 10px 40px;
+    .B1 > ul{
+        /* border: 2px solid red; */
+        display: flex;
+        flex-flow: column;
+        margin-top: 25px;
+        gap: 15px;
+        font-size: 16px;
+        font-weight: 600;
+        a{
+            color: grey;
+        }
+    }
+}
+.Subsect2{
+    /* border: 2px solid blue; */
+    height: 17%;
+    padding: 0px 40px;
+}
+.Subsect2 > ul{
+    display: flex;
+    gap: 30px;
+    li > a{
+        font-weight: 600;
+        color: grey;
+        font-size: 15px;
+    }
+}
+.subsect2 > ul > li > a:hover{
+    color: black;
+}
+.Guides{
+    position: relative;
+    display: flex;
+}
+.Guidedropdown{
+    position: absolute;
+    border: 2px solid rgba(128, 128, 128, 0.062);
+    border-radius: 10px;
+    background-color: white;
+    height: 320px;
+    width: 200px;
+    /* padding-left: 10px; */
+    bottom: 100%;
+    display: flex;
+    align-items: center;
+    display: none;
+    ul{
+        /* border: 2px solid red; */
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-flow: column;  
+        li{
+            /* border: 2px solid green; */
+            height: 100%;
+            width: 100%;
+            padding-left: 12px;
+            color: grey;
+            font-size: 13px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+
+        }
+    }
+}
+.arrow{
+ position: relative;
+ left: 5px;
+ transform: rotate(90deg);
+ color: grey;
+}
+.Guides:hover .Guidedropdown{
+    display: flex;
+}
+.Guidedropdown > ul > li:hover{
+    color: black;
+    outline: none;
+    background-color: rgba(128, 128, 128, 0.548);
+}
+.mark{
+    /* border: 2px solid blue; */
+    display: flex;
+}
+.mark > a:hover{
+    color: black;
+} 
+.Subsect2 > ul > li > a:hover{
+    color: black;
+}
